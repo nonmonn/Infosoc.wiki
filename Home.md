@@ -1,1 +1,1 @@
-Welcome to the Infosoc wiki!
+[[Arquitectura y Stack Tecnológico|Arquitectura-y-Stack]]
